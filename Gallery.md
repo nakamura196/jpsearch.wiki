@@ -1,7 +1,15 @@
 ## Real Time
-* [Map search](https://nakamura196.github.io/jpsearch/map)
-* [Class Hierarchy](https://nakamura196.github.io/jpsearch/tree)
-* [Histogram](https://nakamura196.github.io/jpsearch/timeline)
+
+<table>
+    <tr valign="top">
+        <td width="50%"><a href="https://nakamura196.github.io/jpsearch/map">Map search</a><br/><br><a href="https://nakamura196.github.io/jpsearch/map"><img width="100%" src="https://nakamura196.github.io/jpsearch/assets/images/leaflet.jpg"></a></td>
+        <td width="50%"><a href="https://nakamura196.github.io/jpsearch/tree">Class Hierarchy<br/><br><a href="https://nakamura196.github.io/jpsearch/tree"><img width="100%" src="https://github.com/nakamura196/jpsearch/wiki/images/tree.png"></a></td>
+    </tr>
+<tr valign="top">
+        <td width="50%"><a href="https://nakamura196.github.io/jpsearch/timeline">Histogram</a><br/><br><a href="https://nakamura196.github.io/jpsearch/timeline"><img width="100%" src="https://visjs.org/images/exampleScreenshots/graph2d/2.png"></a></td>
+    </tr>
+    </table>
+
 * [Gallery Prototype](https://nakamura196.github.io/jpsearch2/index#/)
 * [Quiz](https://nakamura196.github.io/jpsearch/quiz)
 * [Providing Organizations](https://nakamura196.github.io/jpsearch/providers_oneline)
