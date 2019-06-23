@@ -6,7 +6,7 @@
         <td width="50%"><a href="https://nakamura196.github.io/jpsearch/tree">Class Hierarchy<br/><br><a href="https://nakamura196.github.io/jpsearch/tree"><img width="100%" src="https://github.com/nakamura196/jpsearch/wiki/images/tree.png"></a></td>
     </tr>
 <tr valign="top">
-        <td width="50%"><a href="https://nakamura196.github.io/jpsearch/timeline">Histogram</a><br/><br><a href="https://nakamura196.github.io/jpsearch/timeline"><img width="100%" src="https://visjs.org/images/exampleScreenshots/graph2d/2.png"></a></td>
+        <td width="50%"><a href="https://nakamura196.github.io/jpsearch/timeline">Histogram</a><br/><br><a href="https://nakamura196.github.io/jpsearch/timeline"><img width="100%" src="https://nakamura196.github.io/jpsearch/assets/images/timeline.jpg"></a></td>
     </tr>
     </table>
 
@@ -15,10 +15,18 @@
 * [Providing Organizations](https://nakamura196.github.io/jpsearch/providers_oneline)
 
 ## Batch
-* [Visualization powered by Public Domain Release 2016 - The New York Public Library](https://nakamura196.github.io/vis_jps/)
-* [Top 20 values in properties](https://nakamura196.github.io/jpsearch/properties)
-* [Databases](https://nakamura196.github.io/jpsearch/databases)
-* [Providing Organizations](https://nakamura196.github.io/jpsearch/providers)
+
+<table>
+    <tr valign="top">
+        <td width="50%"><a href="https://nakamura196.github.io/vis_jps/">Visualization powered by Public Domain Release 2016 - The New York Public Library</a><br/><br><a href="https://nakamura196.github.io/vis_jps/"><img width="100%" src="https://publicdomain.nypl.org/pd-visualization/img/pd_banner_magnified.png"></a></td>
+        <td width="50%"><a href="https://nakamura196.github.io/jpsearch/properties">Top 20 values in properties<br/><br><a href="https://nakamura196.github.io/jpsearch/properties"><img width="100%" src="https://nakamura196.github.io/jpsearch/assets/images/properties.jpg"></a></td>
+    </tr>
+<tr valign="top">
+        <td width="50%"><a href="https://nakamura196.github.io/jpsearch/databases">Databases</a><br/><br><a href="https://nakamura196.github.io/jpsearch/databases"><img width="100%" src="https://nakamura196.github.io/jpsearch/assets/images/properties.jpg"></a></td>
+<td width="50%"><a href="https://nakamura196.github.io/jpsearch/providers">Providing Organizations</a><br/><br><a href="https://nakamura196.github.io/jpsearch/providers"><img width="100%" src="https://nakamura196.github.io/jpsearch/assets/images/properties.jpg"></a></td>
+    </tr>
+    </table>
+
 * [D3 Zoomable Sunburst of databases](https://observablehq.com/@nakamura196/d3-zoomable-sunburst)
 * [IIIF Collection](https://nakamura196.github.io/jpsearch/data/collection.json)
 * [Attributions from IIIF Collection](https://nakamura196.github.io/portal_pro/common/collection?collection=https://nakamura196.github.io/jpsearch/data/collection.json)
