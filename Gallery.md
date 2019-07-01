@@ -9,10 +9,15 @@
         <td width="50%"><a href="https://nakamura196.github.io/jpsearch/timeline">Histogram</a><br/><br><a href="https://nakamura196.github.io/jpsearch/timeline"><img width="100%" src="https://nakamura196.github.io/jpsearch/assets/images/timeline.jpg"></a></td>
 <td width="50%"><a href="https://nakamura196.github.io/jpsearch2/index#/">Gallery Prototype</a><br/><br><a href="https://nakamura196.github.io/jpsearch2/index#/"></a></td>
     </tr>
+<tr valign="top">
+        <td width="50%"><a href="https://nakamura196.github.io/jpsearch/quiz">Quiz</a><br/><br><a href="https://nakamura196.github.io/jpsearch/quiz"></a></td>
+<td width="50%"><a href="https://nakamura196.github.io/jpsearch/puzzle">Puzzle</a><br/><br><a href="https://nakamura196.github.io/jpsearch/puzzle"></a></td>
+    </tr>
+<tr valign="top">
+        <td width="50%"><a href="https://nakamura196.github.io/jpsearch/kuzushiji">くずし字か</a><br/><br><a href="hhttps://nakamura196.github.io/jpsearch/kuzushiji"><img width="100%" src="https://nakamura196.github.io/jpsearch/assets/images/properties.jpg"/></a></td>
+<td width="50%"><a href="https://nakamura196.github.io/jpsearch/providers_online">Providing Organizations</a><br/><br><a href="https://nakamura196.github.io/jpsearch/providers_online"><img width="100%" src="https://nakamura196.github.io/jpsearch/assets/images/properties.jpg"/></a></td>
+    </tr>
     </table>
-
-* [Quiz](https://nakamura196.github.io/jpsearch/quiz)
-* [Providing Organizations](https://nakamura196.github.io/jpsearch/providers_online)
 
 ## Batch
 
