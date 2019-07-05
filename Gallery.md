@@ -30,9 +30,12 @@
         <td width="50%"><a href="https://nakamura196.github.io/jpsearch/databases">Databases</a><br/><br><a href="https://nakamura196.github.io/jpsearch/databases"><img width="100%" src="https://nakamura196.github.io/jpsearch/assets/images/properties.jpg"></a></td>
 <td width="50%"><a href="https://nakamura196.github.io/jpsearch/providers">Providing Organizations</a><br/><br><a href="https://nakamura196.github.io/jpsearch/providers"><img width="100%" src="https://nakamura196.github.io/jpsearch/assets/images/properties.jpg"></a></td>
     </tr>
+<tr>
+<td width="50%"><a href="https://observablehq.com/@nakamura196/d3-zoomable-sunburst">D3 Zoomable Sunburst of databases<br/><br><a href="https://observablehq.com/@nakamura196/d3-zoomable-sunburst"><img width="100%" src="https://camo.githubusercontent.com/1415e2af369262e466534480edbc7baa883e5b58/687474703a2f2f64336a732e6f72672f65782f73756e62757273742e706e67"></a></td>
+</tr>
     </table>
 
-* [D3 Zoomable Sunburst of databases](https://observablehq.com/@nakamura196/d3-zoomable-sunburst)
+## データセット
 * [IIIF Collection](https://nakamura196.github.io/jpsearch/data/collection.json)
 * [Attributions from IIIF Collection](https://nakamura196.github.io/portal_pro/common/collection?collection=https://nakamura196.github.io/jpsearch/data/collection.json)
 * View IIIF Collection
