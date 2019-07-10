@@ -42,12 +42,8 @@
 </tr>
     </table>
 
-## 源氏物語【作成中】
-
-『絵入源氏物語』データベースを用いてTEI/XMLを作成しています。画像は[国文学研究資料館蔵承応3年版本](https://kotenseki.nijl.ac.jp/biblio/200003803/)を利用しています。
-* [第1冊](https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://nakamura196.github.io/jpsearch/data/genji/genji_01.xml&textDirection=vertical#dest_pos)
-* [第2冊](https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://nakamura196.github.io/jpsearch/data/genji/genji_02.xml&textDirection=vertical#dest_pos)
-* [第3冊](https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://nakamura196.github.io/jpsearch/data/genji/genji_03.xml&textDirection=vertical#dest_pos)
+## 源氏物語
+[こちら](../源氏物語)
 
 ## データセット
 * [IIIF Collection](https://nakamura196.github.io/jpsearch/data/collection.json)
