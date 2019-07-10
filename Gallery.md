@@ -39,17 +39,15 @@
 </tr>
 <tr>
 <td width="50%"><a href="https://observablehq.com/@nakamura196/jps-zoomable-circle-packing">Zoomable Circle Packing of databases<br/><br><a href="https://observablehq.com/@nakamura196/jps-zoomable-circle-packing"><img width="100%" src="https://camo.githubusercontent.com/428c04c95f2a18ce7178d9d6135f1eab8df10ebd/687474703a2f2f64336a732e6f72672f65782f7061636b2e706e67"></a></td>
-<td width="50%">源氏物語【作成中】<br/>
-『絵入源氏物語』データベースを用いてTEI/XMLを作成しています。画像は<a href="https://kotenseki.nijl.ac.jp/biblio/200003803/">国文学研究資料館蔵承応3年版本</a>を利用しています。
-<br>
-<ul>
-<li><a href="https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://nakamura196.github.io/jpsearch/data/genji/genji_01.xml&textDirection=vertical#dest_pos">第1冊</a>
-<li><a href="https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://nakamura196.github.io/jpsearch/data/genji/genji_02.xml&textDirection=vertical#dest_pos">第2冊</a>
-<li><a href="https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://nakamura196.github.io/jpsearch/data/genji/genji_03.xml&textDirection=vertical#dest_pos">第3冊</a>
-</ul>
-</td>
 </tr>
     </table>
+
+## 源氏物語【作成中】
+
+『絵入源氏物語』データベースを用いてTEI/XMLを作成しています。画像は[国文学研究資料館蔵承応3年版本](https://kotenseki.nijl.ac.jp/biblio/200003803/)を利用しています。
+* [第1冊](https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://nakamura196.github.io/jpsearch/data/genji/genji_01.xml&textDirection=vertical#dest_pos)
+* [第2冊](https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://nakamura196.github.io/jpsearch/data/genji/genji_02.xml&textDirection=vertical#dest_pos)
+* [第3冊](https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://nakamura196.github.io/jpsearch/data/genji/genji_03.xml&textDirection=vertical#dest_pos)
 
 ## データセット
 * [IIIF Collection](https://nakamura196.github.io/jpsearch/data/collection.json)
