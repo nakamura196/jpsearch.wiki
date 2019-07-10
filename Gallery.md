@@ -43,7 +43,7 @@
     </table>
 
 ## 源氏物語
-[こちら](../源氏物語)
+[こちら](https://github.com/nakamura196/jpsearch/wiki/%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AA%9E)
 
 ## データセット
 * [IIIF Collection](https://nakamura196.github.io/jpsearch/data/collection.json)
