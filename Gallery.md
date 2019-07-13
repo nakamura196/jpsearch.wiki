@@ -45,6 +45,7 @@
 ## IIIFとTEIを用いた画像とテキストの関連付け
 * [源氏物語](https://github.com/nakamura196/jpsearch/wiki/%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AA%9E)
 * [歴史物語](https://github.com/nakamura196/jpsearch/wiki/歴史物語)
+* [吾妻鏡](https://github.com/nakamura196/jpsearch/wiki/吾妻鏡)
 
 ## データセット
 * [IIIF Collection](https://nakamura196.github.io/jpsearch/data/collection.json)
