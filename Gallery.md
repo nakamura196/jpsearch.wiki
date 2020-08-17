@@ -15,10 +15,9 @@
     </tr>
 <tr valign="top">
         <td width="50%"><a href="https://nakamura196.github.io/jpsearch/kuzushiji">Text Conversion to Kuzushiji</a><br/><br><a href="hhttps://nakamura196.github.io/jpsearch/kuzushiji"><img width="100%" src="http://codh.rois.ac.jp/img/U+4E0A.jpg"/></a></td>
-<td width="50%"><a href="https://nakamura196.github.io/jpsearch/providers_online">Providing Organizations</a><br/><br><a href="https://nakamura196.github.io/jpsearch/providers_online"><img width="100%" src="https://nakamura196.github.io/jpsearch/assets/images/properties.jpg"/></a></td>
-    </tr>
-<tr valign="top">
-        <td width="50%"><a href="https://observablehq.com/@nakamura196/jps-sankey-diagram">Sankey Diagram</a><br/><br><a href="https://observablehq.com/@nakamura196/jps-sankey-diagram"><img width="100%" src="https://camo.githubusercontent.com/d9abb5b2b474c0e37728abedb9ba722f8b6e4f24/687474703a2f2f64336a732e6f72672f65782f73616e6b65792e706e67"></a></td>
+<!--
+<td width="50%"><a href="https://nakamura196.github.io/jpsearch/providers_online">Providing Organizations</a><br/><br><a href="https://nakamura196.github.io/jpsearch/providers_online"><img width="100%" src="https://nakamura196.github.io/jpsearch/assets/images/properties.jpg"/></a></td> -->
+<td width="50%"><a href="https://observablehq.com/@nakamura196/jps-sankey-diagram">Sankey Diagram</a><br/><br><a href="https://observablehq.com/@nakamura196/jps-sankey-diagram"><img width="100%" src="https://camo.githubusercontent.com/d9abb5b2b474c0e37728abedb9ba722f8b6e4f24/687474703a2f2f64336a732e6f72672f65782f73616e6b65792e706e67"></a></td>
     </tr>
     </table>
 
