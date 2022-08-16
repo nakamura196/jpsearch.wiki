@@ -1,4 +1,4 @@
-## Real Time
+## リアルタイム処理
 
 <table>
     <tr valign="top">
@@ -21,7 +21,7 @@
     </tr>
     </table>
 
-## Batch
+## バッチ処理
 
 <table>
     <tr valign="top">
